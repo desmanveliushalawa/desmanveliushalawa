@@ -21,39 +21,34 @@
 
 ---
 
+
 ## 👨‍💻 About Me
 
-```python
-class Desman:
-    def __init__(self):
-        self.name = "Desman Velius Halawa"
-        self.education = "Institut Teknologi Sumatera (ITERA)"
-        self.location = "Lampung, Indonesia 🇮🇩"
+Hi! I'm **Desman Velius Halawa**, an aspiring Data Engineer and Data Science enthusiast from Indonesia 🇮🇩.
 
-        self.role = "Aspiring Data Engineer"
+🎓 **Education:** Institut Teknologi Sumatera (ITERA)
 
-        self.interests = [
-            "Data Engineering",
-            "Data Science",
-            "Data Analytics",
-            "Big Data Technologies"
-        ]
+🎯 **Professional Focus:** Data Engineering & Data Science
 
-        self.languages = ["Python", "SQL", "R"]
+💡 **Areas of Interest:**
+- Building scalable and reliable data pipelines
+- Data processing and transformation
+- Big Data technologies and distributed systems
+- Data analytics and business intelligence
 
-        self.tools = [
-            "Apache Kafka",
-            "Apache Spark",
-            "Apache Airflow",
-            "dbt",
-            "PostgreSQL",
-            "Docker"
-        ]
+🛠️ **Technologies & Tools:**
+- **Programming:** Python, SQL, R
+- **Data Engineering:** Apache Kafka, Apache Spark, Apache Airflow, dbt
+- **Database:** PostgreSQL
+- **Infrastructure:** Docker, Git, Linux
 
-    def current_focus(self):
-        return "Building scalable and reliable data pipelines"
+🚀 **Currently Focused On:**
 
-me = Desman()
+Building end-to-end data engineering projects, exploring modern data architectures, and transforming raw data into meaningful insights.
+
+---
+
+I enjoy learning new technologies, solving data-related problems, and building practical projects that turn data into valuable solutions.
 ```
 
 I'm passionate about building data pipelines, processing large datasets, and transforming raw data into meaningful insights.
